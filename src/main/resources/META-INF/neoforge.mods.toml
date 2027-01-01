@@ -1,0 +1,32 @@
+modLoader="lowcodefml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="cataclysm_ef_compat"
+version="1.0.0"
+displayName="Cataclysm x Epic Fight Compat"
+description='''
+Connects L_Ender's Cataclysm weapons with Epic Fight combat animations and weapon types.
+'''
+
+[[dependencies.cataclysm_ef_compat]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.cataclysm_ef_compat]]
+    modId="epicfight"
+    type="required"
+    versionRange="[21.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.cataclysm_ef_compat]]
+    modId="cataclysm"
+    type="optional"
+    versionRange="[1.0,)"
+    ordering="AFTER"
+    side="BOTH"
